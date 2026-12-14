@@ -3,8 +3,8 @@ import type { Gift } from '../types/gift'
 export const gifts: Gift[] = [
   {
     id: 'warmth',
-    title: 'Một chút ấm áp mùa đông',
-    message: 'Giữa mùa đông lạnh giá, mong bạn luôn tìm thấy một vòng tay ấm áp và một nụ cười thật hiền.',
+    title: 'Bất ngờ chưa bé Lyn',
+    message: 'Chúc người yêu của mình một mùa Giáng sinh an lành, vui vẻ và luôn rạng rỡ như ánh đèn cây thông Noel.',
     kind: 'message',
     color: '#C62828',
     accent: '#FFD166',
@@ -15,7 +15,7 @@ export const gifts: Gift[] = [
   {
     id: 'favorite',
     title: 'Kỷ niệm ngọt ngào',
-    message: 'Những khoảnh khắc bình dị cũng trở nên thật đẹp khi ta cùng sẻ chia.',
+    message: 'Giáng sinh vui vẻ nhé, người thương! Mong mùa lễ này mang đến cho chúng mình thật nhiều niềm vui.',
     kind: 'memory',
     color: '#174D38',
     accent: '#F8FAFF',
@@ -26,7 +26,7 @@ export const gifts: Gift[] = [
   {
     id: 'wish',
     title: 'Điều ước đêm Noel',
-    message: 'Chúc mọi ước mơ bạn ấp ủ đều tìm được đường trở thành hiện thực.',
+    message: 'Chúc người mình yêu một mùa Noel ấm áp. Cảm ơn vì đã đến và cùng mình chia sẻ những ngày bình thường.',
     kind: 'wish',
     color: '#B8862E',
     accent: '#C62828',
@@ -37,7 +37,7 @@ export const gifts: Gift[] = [
   {
     id: 'laugh',
     title: 'Niềm vui bạn mang đến',
-    message: 'Chúc bạn luôn tìm thấy tiếng cười và những cuộc phiêu lưu rực rỡ trong từng ngày bình thường.',
+    message: 'Mong những điều dịu dàng nhất sẽ đến với cậu. Giáng sinh an lành nhé!',
     kind: 'playful',
     color: '#9F3B58',
     accent: '#F8FAFF',
@@ -48,7 +48,7 @@ export const gifts: Gift[] = [
   {
     id: 'promise',
     title: 'Lời chúc bình an',
-    message: 'Mong bạn luôn có người để sẻ chia, có nơi để trở về và có thật nhiều điều tốt đẹp phía trước.',
+    message: 'Noel này được ở bên cậu đã là một món quà thật quý. Chúc chúng mình có một buổi tối đáng nhớ.',
     kind: 'message',
     color: '#315A78',
     accent: '#FFD166',
@@ -59,7 +59,7 @@ export const gifts: Gift[] = [
   {
     id: 'our-story',
     title: 'Điều kỳ diệu của Giáng sinh',
-    message: 'Mong mùa lễ hội này mang đến cho bạn thật nhiều yêu thương, những tiếng cười trong trẻo và khoảnh khắc đáng nhớ bên những người thân yêu.',
+    message: 'Chúc người thương bình an, có thời gian nghỉ ngơi và được làm những điều mình thích.',
     kind: 'special',
     color: '#C62828',
     accent: '#FFE8A3',
@@ -71,7 +71,7 @@ export const gifts: Gift[] = [
   {
     id: 'merry-holly',
     title: 'Lời chúc mùa đông',
-    message: 'Chúc bạn có một mùa Giáng sinh ấm áp, bình yên và ngập tràn những điều nhỏ bé đáng yêu.',
+    message: 'Mong mùa Giáng sinh của chúng mình có thêm tiếng cười, những cuộc trò chuyện và một cái nắm tay thật lâu.',
     kind: 'message',
     color: '#A8323B',
     accent: '#D5B56F',
@@ -82,7 +82,7 @@ export const gifts: Gift[] = [
   {
     id: 'santa-surprise',
     title: 'Nụ cười của ông già Noel',
-    message: 'Mong món quà nhỏ này mang đến cho bạn một nụ cười thật tươi trong đêm Noel.',
+    message: 'Giáng sinh an lành nhé! Mong chúng mình tiếp tục dành cho nhau sự quan tâm trong những ngày sắp tới.',
     kind: 'playful',
     color: '#B92D27',
     accent: '#F6D38A',
@@ -92,8 +92,8 @@ export const gifts: Gift[] = [
   },
   {
     id: 'christmas-wonder',
-    title: 'Bất ngờ chưa bé Lyn',
-    message: 'Chúc người yêu của mình một mùa Giáng sinh an lành, vui vẻ và luôn rạng rỡ như ánh đèn cây thông Noel.',
+    title: 'Bất ngờ đêm Giáng sinh',
+    message: 'Cảm ơn vì đã làm năm nay của mình có thêm nhiều điều để nhớ. Chúc cậu một mùa Noel thật vui.',
     kind: 'wish',
     color: '#34765E',
     accent: '#F28A78',

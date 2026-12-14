@@ -16,10 +16,9 @@ function App() {
 
   const openGift = (gift: Gift) => {
     if (openingGiftId) return
-    const surprise = gifts[Math.floor(Math.random() * gifts.length)]
     setOpeningGiftId(gift.id)
     window.setTimeout(() => {
-      setSelectedGift(surprise)
+      setSelectedGift(gift)
       setOpeningGiftId(null)
     }, 620)
   }
@@ -56,7 +55,7 @@ function App() {
 
       <ChristmasTree />
 
-      <section className="gifts" aria-label="Những món quà Giáng sinh">
+      <section className="gifts" aria-label="Những món quà Giáng sinh, vuốt ngang để xem tất cả">
         {gifts.map((gift) => (
           <GiftBox
             key={gift.id}
