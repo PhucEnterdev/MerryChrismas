@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 520">
+  <defs>
+    <linearGradient id="evergreen" x1="0" y1="0" x2="1" y2=".25">
+      <stop stop-color="#0D3528"/><stop offset=".48" stop-color="#236348"/><stop offset="1" stop-color="#0A2B22"/>
+    </linearGradient>
+    <linearGradient id="snow" x1="0" y1="0" x2=".8" y2="1">
+      <stop stop-color="#FFF"/><stop offset="1" stop-color="#BED1D5"/>
+    </linearGradient>
+    <radialGradient id="treeGlow">
+      <stop stop-color="#FFD166" stop-opacity=".42"/><stop offset="1" stop-color="#FFD166" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="star">
+      <stop stop-color="#FFF9D7"/><stop offset=".45" stop-color="#FFD166"/><stop offset="1" stop-color="#E9A83C"/>
+    </radialGradient>
+    <filter id="starGlow" x="-150%" y="-150%" width="400%" height="400%">
+      <feGaussianBlur stdDeviation="10" result="blur"/><feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <filter id="softShadow" x="-30%" y="-10%" width="160%" height="140%">
+      <feDropShadow dx="0" dy="10" stdDeviation="8" flood-color="#07182E" flood-opacity=".28"/>
+    </filter>
+  </defs>
+  <ellipse cx="210" cy="282" rx="194" ry="206" fill="url(#treeGlow)"/>
+  <g filter="url(#softShadow)">
+    <path d="M190 433h40l10 65h-60Z" fill="#76503A"/>
+    <path d="M210 56c-17 28-29 47-42 64 12-2 23-5 34-10-25 34-52 67-77 101 17-3 33-8 48-15-37 47-75 92-116 139 30-4 58-11 84-22-35 45-68 89-99 135h336c-31-46-64-90-99-135 26 11 54 18 84 22-41-47-79-92-116-139 15 7 31 12 48 15-25-34-52-67-77-101 11 5 22 8 34 10-13-17-25-36-42-64Z" fill="url(#evergreen)"/>
+    <path d="M210 63c-12 30-30 53-51 76 18-3 35-8 51-16 16 8 33 13 51 16-21-23-39-46-51-76Z" fill="#2D7650" opacity=".78"/>
+    <path d="M210 127c-25 37-57 71-91 108 31-4 61-14 91-30 30 16 60 26 91 30-34-37-66-71-91-108Z" fill="#2A704B" opacity=".72"/>
+    <path d="M210 211c-41 47-85 95-137 146 47-7 93-24 137-49 44 25 90 42 137 49-52-51-96-99-137-146Z" fill="#247048" opacity=".72"/>
+    <path d="M210 298c-31 45-70 92-113 137 39-4 77-18 113-39 36 21 74 35 113 39-43-45-82-92-113-137Z" fill="#226543" opacity=".74"/>
+    <g fill="url(#snow)" opacity=".98">
+      <path d="M174 106c7 3 14 2 22-2 4 8 9 16 14 22 5-6 10-14 14-22 8 4 15 5 22 2-9 12-20 21-36 29-16-8-27-17-36-29Z"/>
+      <path d="M135 192c20 5 42 0 64-13l-4 9c-21 14-41 19-60 15Zm75-13c22 13 44 18 64 13l0 11c-19 4-39-1-60-15Z"/>
+      <path d="M94 303c35 6 71-3 109-25l-4 12c-35 23-69 33-101 26Zm113-13c38 22 74 31 109 25l-4 13c-32 7-66-3-101-26Z"/>
+      <path d="M76 415c43 4 88-8 134-35l-5 12c-42 23-81 34-119 30Zm134-35c46 27 91 39 134 35l-10 16c-39 4-81-7-129-39Z"/>
+    </g>
+  </g>
+  <g fill="none" stroke="#F5D991" stroke-width="3" stroke-linecap="round" opacity=".8">
+    <path d="M184 164c14 9 26 9 39 0s26-9 39 0"/>
+    <path d="M128 273c24 15 49 15 74 0s50-15 75 0 50 15 75 0"/>
+    <path d="M105 383c35 20 70 20 105 0s70-20 105 0"/>
+  </g>
+  <g fill="#FFF2BC">
+    <circle cx="184" cy="152" r="4"/><circle cx="213" cy="168" r="4"/><circle cx="242" cy="152" r="4"/>
+    <circle cx="125" cy="257" r="4"/><circle cx="169" cy="270" r="4"/><circle cx="214" cy="252" r="4"/><circle cx="260" cy="270" r="4"/><circle cx="305" cy="257" r="4"/>
+    <circle cx="107" cy="365" r="4"/><circle cx="158" cy="379" r="4"/><circle cx="210" cy="359" r="4"/><circle cx="262" cy="379" r="4"/><circle cx="313" cy="365" r="4"/>
+  </g>
+  <g fill="#FFD166" opacity=".5">
+    <circle cx="184" cy="152" r="11"/><circle cx="242" cy="152" r="11"/><circle cx="125" cy="257" r="11"/><circle cx="214" cy="252" r="12"/><circle cx="305" cy="257" r="11"/><circle cx="158" cy="379" r="11"/><circle cx="262" cy="379" r="11"/>
+  </g>
+  <g fill="#B92E35" stroke="#F3C875" stroke-width="2">
+    <circle cx="210" cy="119" r="8"/><circle cx="163" cy="218" r="10"/><circle cx="264" cy="220" r="9"/>
+    <circle cx="105" cy="329" r="11"/><circle cx="210" cy="318" r="10"/><circle cx="316" cy="329" r="11"/>
+    <circle cx="153" cy="423" r="10"/><circle cx="268" cy="423" r="10"/>
+  </g>
+  <g fill="url(#star)" stroke="#FFF3C5" stroke-width="2" filter="url(#starGlow)">
+    <path d="m210 9 12 25 28 4-20 19 5 28-25-13-25 13 5-28-20-19 28-4Z"/>
+  </g>
+</svg>
