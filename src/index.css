@@ -135,7 +135,9 @@ button { font: inherit; }
   .normal-gift-copy { min-height:300px;padding:40px 24px 30px; }.normal-gift-copy h2{font-size:25px}.normal-gift-copy p{font-size:14px;}
 }
 @media (prefers-reduced-motion: reduce) {
-  *,*::before,*::after { animation-duration:.01ms!important;animation-iteration-count:1!important;scroll-behavior:auto!important; }
+  html { scroll-behavior: auto !important; }
+  .stars > span,
+  .floating-hearts span { animation: none !important; }
 }
 
 /* Illustrated lighting and depth */
@@ -646,12 +648,6 @@ button { font: inherit; }
 }
 
 @media (prefers-reduced-motion: reduce) {
-  .santa-route {
-    animation: none;
-    transform: translateX(calc(-100% - 40px));
-    opacity: 0;
-  }
-
   .tree-light-path {
     animation: none;
     stroke-dashoffset: 0;
